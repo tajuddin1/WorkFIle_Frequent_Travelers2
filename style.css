@@ -223,7 +223,7 @@ ul {
 
 .info.red .card img {
   position: absolute;
-  max-width: 260px;
+  max-width: 235px;
   left: 20px;
   top: 52%;
   transform: translate(0, -48%) rotate(4deg);
@@ -301,7 +301,7 @@ ul {
   }
 
   .info.red .card img {
-    max-width: 220px;
+    max-width: 180px;
     left: 10px;
   }
 
@@ -368,7 +368,7 @@ ul {
   }
 
   .footer {
-    padding: 130px 0 40px;
+    padding: 110px 0 40px;
   }
 
   .row {
